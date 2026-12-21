@@ -1,4 +1,4 @@
-# Catatanku (SecureNotesAuth)
+# Catatan - Tugas Pertemuan13 (SecureNotesAuth)
 
 Aplikasi catatan pribadi Android (Kotlin, Jetpack Compose) dengan authentication, authorization, dan Bearer Token.
 
