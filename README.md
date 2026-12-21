@@ -35,24 +35,30 @@ Aplikasi catatan pribadi Android (Kotlin, Jetpack Compose) dengan authentication
 
 ### 1. Home server (CasaOS)
 API berjalan sebagai container `auth-api`.
-![CasaOS](docs/4.png)
+<img width="1823" height="992" alt="Screenshot 2026-12-21 113537" src="https://github.com/user-attachments/assets/5653e936-6705-46b2-a43e-678a869facec" />
+
 
 ### 2. File API dan database
 `index.php` dan `data.db` di `/DATA/AppData/auth_api`.
-![File server](docs/5.png)
+<img width="1823" height="992" alt="Screenshot 2026-12-21 113532" src="https://github.com/user-attachments/assets/f6137e41-7e00-4f77-b691-0094b40c5b50" />
+
 
 ### 3. Koneksi Tailscale
 PC dan server terhubung dalam satu jaringan.
-![Tailscale](docs/6.png)
+<img width="1010" height="793" alt="Screenshot 2026-12-21 113546" src="https://github.com/user-attachments/assets/c480b2c4-1484-4c33-b6f2-39f85af604ed" />
+
 
 ### 4. Login
-![Login](docs/1.png)
+<img width="1920" height="1038" alt="Screenshot 2026-12-21 113131" src="https://github.com/user-attachments/assets/f47a473c-bbb3-4935-b238-c12e50635a47" />
+
 
 ### 5. Halaman catatan
-![Catatan](docs/2.png)
+<img width="1920" height="1038" alt="Screenshot 2026-12-21 113210" src="https://github.com/user-attachments/assets/180be886-79fb-48ce-86fd-2c8491d4dfbd" />
+
 
 ### 6. Pengaturan akun dan token
-![Akun](docs/3.png)
+<img width="1920" height="1038" alt="Screenshot 2026-12-21 113215" src="https://github.com/user-attachments/assets/011ddf5f-0bf5-4d6e-a471-45ca07485ce6" />
+
 
 ## Menjalankan
 1. Salin `server_auth_php/index.php` ke `/DATA/AppData/auth_api`, lalu jalankan:
@@ -62,7 +68,10 @@ sudo docker run -d --name auth-api --restart unless-stopped -p 8088:8000 \
 ```
 2. Sesuaikan IP server di `RetrofitClient.kt` dan `network_security_config.xml`.
 3. Buka project di Android Studio, Run, lalu daftar akun.
-[index(1).php](https://github.com/user-attachments/files/36631864/index.1.php)
+
+Php Index
+
+[index.1.php](https://github.com/user-attachments/files/36631932/index.1.php)
 <?php
 header('Content-Type: application/json'); header('Cache-Control: no-store');
 $db = new PDO('sqlite:' . __DIR__ . '/data.db');
